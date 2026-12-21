@@ -33,9 +33,9 @@ modules:
     sources:
       - type: git
         url: https://github.com/DeedleFake/trayscale
-        tag: v0.21.0
-        commit: 53579a3750196838a139592401cb6908f502d2df
+        tag: v0.22.0
+        commit: 5a2791f5081bbcc94bd2155dcf9091cd37cc6f2f
       - type: archive
-        url: https://github.com/DeedleFake/trayscale/releases/download/v0.21.0/trayscale-vendor.tar.zst
-        sha256: d2223ac88c51f3d6243f6aa6eec6d885b628fcc408082d1c82df4114b8a067f3
+        url: https://github.com/DeedleFake/trayscale/releases/download/v0.22.0/trayscale-vendor.tar.zst
+        sha256: d0d6f641b43acd19f8effe091397ff7a1a84b3346ca47f2cd5a2b9ee32e6b9f7
         strip-components: 0
